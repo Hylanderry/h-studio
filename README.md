@@ -2,6 +2,9 @@
 
 Estúdio local completo para criação, clonagem de estilos próprios, esteira de produção, agendamento e publicação multi-plataforma de canais de vídeo.
 
+### Download Direto (1 clique)
+- **[Baixar H-Studio-v0.0.1.zip](https://github.com/Hylanderry/h-studio/releases/latest/download/H-Studio-v0.0.1.zip)** — extraia o ZIP e rode `INSTALAR-HSTUDIO.ps1` → `INICIAR-HSTUDIO.ps1`.
+
 > **Licença Proprietária (All Rights Reserved):** consulte [LICENSE](LICENSE). O núcleo do software é distribuído compilado, criptografado (`AES-256-GCM`) e protegido por selo de integridade `SHA-256`. Alterações no núcleo do aplicativo não são permitidas.
 
 ---
