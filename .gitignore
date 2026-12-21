@@ -1,0 +1,39 @@
+# === SEGREDOS, CHAVES E DADOS PRIVADOS DO USUÁRIO ===
+.env
+.env.*
+*.env
+client_secret.json
+*client_secret*.json
+*token*.json
+painel/.env
+painel/client_secret.json
+painel/dados/
+painel/canais/
+painel/ponte-ia/
+
+# === CANAIS, ESTILOS PRIVADOS, VOZ E VÍDEOS DO USUÁRIO ===
+0-marcas/
+2-minha-voz/
+3-referencias/
+4-estilos/*
+!4-estilos/.gitkeep
+!4-estilos/ESQUEMA-ESTILOS.md
+6-prontos/
+7-midia-e-som/
+backups/
+diario/
+CONTEXTO.md
+
+# === TEMPORÁRIOS E BANCO ===
+.DS_Store
+Thumbs.db
+*.log
+*.sqlite
+*.sqlite-wal
+*.sqlite-shm
+*.db
+*.db-wal
+*.db-shm
+__pycache__/
+*.pyc
+.venv/

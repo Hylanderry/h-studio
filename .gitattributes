@@ -1,0 +1,3 @@
+# Preserva bytes exatos dos arquivos selados pelo integrity.json (Windows/Mac/Linux)
+painel/app/** binary
+painel/frontend-dist/** binary

@@ -1,0 +1,1 @@
+import{u as o,a}from"./index-DwCqAWfa.js";function i(){const{snapshot:e}=o(),s=a(n=>n.selectedChannelId);return e?.channels.find(n=>n.id===s)}function r(e){return e?e.id==="depois-das-onze"||e.observacoes.toLowerCase().includes("proibido 3d"):!1}function d(e){return e?e.vozId==="sem-voz":!1}export{d as a,r as i,i as u};

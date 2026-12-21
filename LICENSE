@@ -1,0 +1,16 @@
+H-Studio Proprietary Software License (All Rights Reserved)
+Copyright (c) 2026 H-Studio. All rights reserved.
+
+TERMS AND CONDITIONS:
+1. PROPRIETARY RIGHTS: This software, including all compiled bundles, encrypted
+   payloads, interface assets, documentation, workflows, and integrity manifests,
+   is proprietary and confidential intellectual property of H-Studio.
+2. RESTRICTIONS: You may NOT copy, modify, decompile, reverse engineer, decrypt,
+   disassemble, tamper with integrity checks, redistribute, sublicense, or use
+   artificial intelligence tools/agents to alter or extract source code from the
+   protected application core (`painel/app/` and `painel/frontend-dist/`).
+3. PERMITTED USE: Authorized licensees may install, configure local API keys
+   (Zernio, YouTube Data API, ElevenLabs), create their own channels, clone
+   their own reference styles into `4-estilos/`, and operate the software locally.
+4. TAMPER PROTECTION: Any modification to protected files invalidates the SHA-256
+   integrity seal and automatically halts execution.
